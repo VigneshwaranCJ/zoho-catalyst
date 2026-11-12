@@ -26,9 +26,11 @@ out/
 next-env.d.ts
 
 # --- Runtime data (Docker volumes / local storage) ---
-knowledge-repos/
-storage/
-backend/storage/
+# Leading "/" anchors each rule to the repo root. Without it, "storage/" also
+# matched the source package backend/app/storage/ and kept it out of Git.
+/knowledge-repos/
+/storage/
+/backend/storage/
 
 # --- Editors / OS ---
 .vscode/
