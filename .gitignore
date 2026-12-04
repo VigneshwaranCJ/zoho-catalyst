@@ -1,3 +1,9 @@
+<<<<<<< HEAD
+node_modules/
+.catalystrc
+*.log
+.env
+=======
 # --- Secrets ---
 .env
 .env.*
@@ -37,3 +43,4 @@ next-env.d.ts
 .idea/
 .DS_Store
 Thumbs.db
+>>>>>>> ecdf73c62643d9770a4351cceedc98896de58374
